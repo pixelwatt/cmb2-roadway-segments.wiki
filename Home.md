@@ -1,5 +1,6 @@
 # CMB2 Roadway Segments Documentation
 
+
 ## Adding a field
 
 Basic Usage:
@@ -32,6 +33,7 @@ To disable roadway snapping for polylines, set the "disable_snap" argument:
         'type' => 'snapmap',   
     ) ); 
 
+
 ## Displaying A Map (Shortcode Option)
 
 To display a map in post content, use the `[snapmap]` shortcode. The shortcode will only show a map that has been added to the same post.
@@ -40,6 +42,7 @@ To display a map in post content, use the `[snapmap]` shortcode. The shortcode w
 * width: Specify a width for the map (defaults to 100%)
 * height: Specify a height for the map (defaults to 400px)
 * zoom: Specify the map zoom level to start on (defaults to 16)
+
 
 ## Displaying A Map (Template Tag)
 
