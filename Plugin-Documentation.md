@@ -35,7 +35,21 @@ To disable roadway snapping for polylines, set the "disable_snap" argument:
 To display a map in post content, use the `[snapmap]` shortcode. The shortcode will only show a map that has been added to the same post.
 
 ### Arguments:
-* width: Specify a width for the map (defaults to 100%)_
-* height: Specify a height for the map (defaults to 400px)_
-* zoom: Specify the map zoom level to start on (defaults to 16)_
+* width: Specify a width for the map (defaults to 100%)
+* height: Specify a height for the map (defaults to 400px)
+* zoom: Specify the map zoom level to start on (defaults to 16)
 
+## Displaying A Map (Template Tag)
+
+To display a custom map in your theme, the following function can be utilized:
+`snapmap_build_single($id='',$width='100%',$height='400px',$zoom='16', $center=false, $marker=false, $mapquery=false, $mapstyle=false)`
+
+### Arguments:
+* id: The ID of the current item. If providing a custom query, this can be any number.
+* width: Specify a width for the map (defaults to 100%)
+* height: Specify a height for the map (defaults to 400px)
+* zoom: Specify the map zoom level to start on (defaults to 16)
+* center: If you would like to manually set the center point of the map, provide an array with the longitude and latitude (ex: `$center = array( 'lat' => '34.71718357761681', 'lng' => '-86.58217504620552' )` )
+* marker: If you would like to use a custom map marker for pins displayed on the map, provide an array with the marker's image URL, size in pixels (width/height), origin, and anchor. (ex: `$marker = array( 'url' => 'http://my.domain.com/marker.png', 'size' => '50,50', 'origin' => '0,0', 'anchor' => '25,50' )` )
+* mapquery: A custom set of WP_Query args to pull map data from multiple posts
+* mapstyle: A JSON array of custom map styles
